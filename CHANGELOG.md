@@ -1,5 +1,11 @@
 # Historia zmian
 
+## 0.1.2 — 2026-11-29
+
+- Naprawa wykrywania wiadomości: monitor korzysta z selektorów autorów i awaryjnie z elementów tur rozmowy.
+- Szczegóły pokazują źródło wykrywania wiadomości.
+- Zachowano transparentne oznaczenie limitów, tokenów i procentu zadania jako niedostępnych, bez odpytywania nieudokumentowanych endpointów.
+
 ## 0.1.1 — 2026-11-29
 
 - Status procentu wykonania, limitów oraz tokenów/kontekstu jest stale widoczny na pasku.
