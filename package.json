@@ -1,0 +1,7 @@
+{
+  "name": "zuzycie-zasobow-chatgpt",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Rozszerzenie przeglądarki: postęp rozmowy ChatGPT i jawność źródeł danych",
+  "scripts": { "test": "node --test" }
+}
