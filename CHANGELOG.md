@@ -1,5 +1,12 @@
 # Historia zmian
 
+## 0.1.3 — 2026-11-29
+
+- Rozszerzone wykrywanie wiadomości o markery nowego app-shell ChatGPT (search-unit, user-bubble i assistant markdown).
+- Rozszerzone wykrywanie edytora oraz wysyłania przez Enter, submit i przycisk.
+- Test regresyjny dla nowego układu DOM.
+- Inicjalizacja stanu nie uznaje wczytanej, zakończonej rozmowy za aktywne zadanie.
+
 ## 0.1.2 — 2026-11-29
 
 - Naprawa wykrywania wiadomości: monitor korzysta z selektorów autorów i awaryjnie z elementów tur rozmowy.
