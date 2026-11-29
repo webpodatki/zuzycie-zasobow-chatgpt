@@ -23,7 +23,7 @@ test('skrypt jawnie oznacza niedostępne dane i używa fallbacku wykrywania wiad
 });
 
 test('skrypt uruchamia się w minimalnym środowisku DOM', () => {
-  const node = () => ({ setAttribute() {}, remove() {}, querySelector: () => null, set innerHTML(v) {}, id: '' });
+  const node = () => ({ setAttribute() {}, remove() {}, querySelector: () => ({ set onclick(fn) {}, set textContent(v) {}, set value(v) {}, get value() { return ''; } }), set innerHTML(v) {}, id: '' });
   const context = { document: { querySelector: () => null, querySelectorAll: () => [], createElement: node, body: { prepend() {} }, documentElement: {}, addEventListener() {} }, MutationObserver: class { observe() {} }, chrome: { storage: { local: { get: (_, cb) => cb({}), set() {} }, onChanged: { addListener() {} } } }, setInterval() {}, setTimeout() {}, Date, console };
   vm.runInNewContext(fs.readFileSync('src/content.js', 'utf8'), context);
   assert.ok(context);
