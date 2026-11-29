@@ -1,7 +1,8 @@
 {
   "name": "zuzycie-zasobow-chatgpt",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "private": true,
-  "description": "Rozszerzenie przeglądarki: postęp rozmowy ChatGPT i jawność źródeł danych",
+  "type": "module",
+  "description": "Local monitor of provider-visible ChatGPT usage data",
   "scripts": { "test": "node --test" }
 }
