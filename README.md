@@ -9,9 +9,9 @@
 | Liczba widocznych wiadomości użytkownika i odpowiedzi | Zmierzona w DOM | Tylko elementy załadowane w bieżącej stronie; nie obejmuje ukrytych ani niezaładowanych wiadomości. |
 | Czas bieżącej odpowiedzi | Zmierzony lokalnie | Od wykrycia wysłania; przy nawigacji lub przeładowaniu pomiar zaczyna się od nowa. |
 | Stan generowania | Obserwowany w DOM | Wykrywany po przycisku zatrzymania i zmianach strony; selektory mogą wymagać aktualizacji po zmianach ChatGPT. |
-| Procent wykonania zadania | Niedostępny | Strona nie udostępnia planu zadań ani rzeczywistego procentu. Rozszerzenie pokazuje obserwowany stan odpowiedzi i czas, bez zgadywania liczby. |
-| Limity godzinowe i tygodniowe | Niedostępne | Rozszerzenie nie odczytuje nieudokumentowanych endpointów ani danych konta. Nie pokazuje zmyślonych limitów. |
-| Tokeny i zajętość kontekstu | Niedostępne | Nie są ujawniane przez standardowe elementy DOM rozmowy. |
+| Procent wykonania zadania | Niedostępny | Widoczny stale na pasku. Strona nie udostępnia planu zadań ani rzeczywistego procentu; rozszerzenie nie zgaduje liczby. |
+| Limity godzinowe i tygodniowe | Niedostępne | Widoczne stale na pasku. Rozszerzenie nie odczytuje nieudokumentowanych endpointów ani danych konta. |
+| Tokeny i zajętość kontekstu | Niedostępne | Widoczne stale na pasku. Standardowe elementy strony ChatGPT ich nie ujawniają. |
 
 W panelu „Szczegóły” każda kategoria ma opis źródła. Punkt kontrolny służy do ręcznego zapisania krótkiej notatki; pozostaje w magazynie lokalnym przeglądarki. Pasek można ukryć przyciskiem × i przywrócić skrótem **Ctrl+Shift+U**.
 

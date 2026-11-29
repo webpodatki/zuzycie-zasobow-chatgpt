@@ -3,10 +3,15 @@
 #chatgpt-usage-progress .cg-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 9px 12px; }
 #chatgpt-usage-progress .cg-state { padding: 3px 8px; border-radius: 999px; background: #f0f0f0; }
 #chatgpt-usage-progress .cg-meta { color: #565869; }
+#chatgpt-usage-progress .cg-metrics { display: grid; grid-template-columns: repeat(3, minmax(150px, 1fr)); gap: 8px; padding: 0 12px 10px; }
+#chatgpt-usage-progress .cg-metric { display: flex; flex-direction: column; gap: 2px; padding: 8px 10px; border: 1px solid #e5e5eb; border-radius: 8px; background: #f7f7f8; }
+#chatgpt-usage-progress .cg-metric span { color: #565869; font-size: 12px; }
+#chatgpt-usage-progress .cg-metric strong { font-size: 14px; }
 #chatgpt-usage-progress small { color: #8e8ea0; }
 #chatgpt-usage-progress button { cursor: pointer; border: 1px solid #c5c5d2; border-radius: 7px; background: #fff; padding: 4px 9px; color: inherit; }
 #chatgpt-usage-progress .cg-hide { margin-left: auto; font-size: 18px; line-height: 1; }
 #chatgpt-usage-progress .cg-details { border-top: 1px solid #e5e5eb; padding: 4px 14px 12px; }
 #chatgpt-usage-progress .cg-details p { margin: 7px 0; }
 #chatgpt-usage-progress input { margin: 4px; padding: 5px; border: 1px solid #c5c5d2; border-radius: 5px; }
-@media (prefers-color-scheme: dark) { #chatgpt-usage-progress { color: #ececf1; background: #2b2b32; border-color: #565869; } #chatgpt-usage-progress .cg-state, #chatgpt-usage-progress button { background: #3f3f46; color: #ececf1; border-color: #565869; } #chatgpt-usage-progress .cg-meta { color: #c5c5d2; } }
+@media (max-width: 620px) { #chatgpt-usage-progress .cg-metrics { grid-template-columns: 1fr; } }
+@media (prefers-color-scheme: dark) { #chatgpt-usage-progress { color: #ececf1; background: #2b2b32; border-color: #565869; } #chatgpt-usage-progress .cg-state, #chatgpt-usage-progress button { background: #3f3f46; color: #ececf1; border-color: #565869; } #chatgpt-usage-progress .cg-meta, #chatgpt-usage-progress .cg-metric span { color: #c5c5d2; } #chatgpt-usage-progress .cg-metric { background: #35353b; border-color: #565869; } }

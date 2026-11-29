@@ -14,7 +14,12 @@ test('skrypt treści jawnie oznacza postęp jako szacunek i nie deklaruje odczyt
   const source = fs.readFileSync('src/content.js', 'utf8');
   assert.match(source, /procent ukończenia niedostępny/);
   assert.match(source, /new MutationObserver\(records =>/);
-  assert.match(source, /Limity godzinowe i tygodniowe:<\/b> niedostępne/);
+  assert.match(source, /aria-label="Dostępność danych o użyciu"/);
+  assert.match(source, /Procent wykonania zadania/);
+  assert.match(source, /Limity godzinowe i tygodniowe/);
+  assert.match(source, /Tokeny i zajętość kontekstu/);
+  assert.match(source, /Limity godzinowe i tygodniowe/);
+  assert.match(source, /brak wiarygodnego źródła danych/);
   assert.doesNotMatch(source, /fetch\s*\(|XMLHttpRequest|Authorization/);
 });
 
