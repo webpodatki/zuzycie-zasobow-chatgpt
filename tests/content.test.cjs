@@ -12,7 +12,8 @@ test('manifest ogranicza rozszerzenie do stron ChatGPT i nie prosi o dostęp do 
 
 test('skrypt treści jawnie oznacza postęp jako szacunek i nie deklaruje odczytu limitów', () => {
   const source = fs.readFileSync('src/content.js', 'utf8');
-  assert.match(source, /postęp treści odpowiedzi: szacunek/);
+  assert.match(source, /procent ukończenia niedostępny/);
+  assert.match(source, /new MutationObserver\(records =>/);
   assert.match(source, /Limity godzinowe i tygodniowe:<\/b> niedostępne/);
   assert.doesNotMatch(source, /fetch\s*\(|XMLHttpRequest|Authorization/);
 });

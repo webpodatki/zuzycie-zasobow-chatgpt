@@ -9,7 +9,7 @@
 | Liczba widocznych wiadomości użytkownika i odpowiedzi | Zmierzona w DOM | Tylko elementy załadowane w bieżącej stronie; nie obejmuje ukrytych ani niezaładowanych wiadomości. |
 | Czas bieżącej odpowiedzi | Zmierzony lokalnie | Od wykrycia wysłania; przy nawigacji lub przeładowaniu pomiar zaczyna się od nowa. |
 | Stan generowania | Obserwowany w DOM | Wykrywany po przycisku zatrzymania i zmianach strony; selektory mogą wymagać aktualizacji po zmianach ChatGPT. |
-| Procent postępu | Szacowany | Wyłącznie heurystyka na podstawie długości widocznej odpowiedzi. Nie jest procentem wykonania zadania. |
+| Procent wykonania zadania | Niedostępny | Strona nie udostępnia planu zadań ani rzeczywistego procentu. Rozszerzenie pokazuje obserwowany stan odpowiedzi i czas, bez zgadywania liczby. |
 | Limity godzinowe i tygodniowe | Niedostępne | Rozszerzenie nie odczytuje nieudokumentowanych endpointów ani danych konta. Nie pokazuje zmyślonych limitów. |
 | Tokeny i zajętość kontekstu | Niedostępne | Nie są ujawniane przez standardowe elementy DOM rozmowy. |
 
@@ -26,7 +26,7 @@ Rozszerzenie działa wyłącznie na `chatgpt.com` i `chat.openai.com`. Nie wymag
 
 ## Testy
 
-Wymagany Node.js 20 lub nowszy. Uruchom `npm test`.
+Wymagany Node.js 20 lub nowszy. Uruchom `npm test` (albo `node --test`, bez instalowania zależności).
 
 ## Wersjonowanie
 
